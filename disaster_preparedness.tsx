@@ -4713,6 +4713,11 @@ export default function App() {
                   : 'bg-slate-100 border-slate-200 text-slate-700 hover:bg-slate-200'
               }`}
             >
+              </button>
+      </header>
+    </div>
+  );
+}
               {isDark ? <SunIcon /> : <MoonIcon />}
               <span className="hidden sm:inline">{isDark ? 'Light' : 'Dark'}</span>
             </button>
